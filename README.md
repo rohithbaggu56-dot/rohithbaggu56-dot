@@ -342,6 +342,8 @@ Detection rules are how L1 analysts scale their attention. Good rules catch atta
 ![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logoColor=white)
 ![ModSecurity](https://img.shields.io/badge/ModSecurity-FF0000?style=flat-square&logoColor=white)
 ![Hydra](https://img.shields.io/badge/Hydra-2F2F2F?style=flat-square&logo=kalilinux&logoColor=white)
+![Windows Defender Firewall](https://img.shields.io/badge/Windows_Defender_Firewall-0078D4?style=flat-square&logo=windows&logoColor=white)
+![UFW](https://img.shields.io/badge/UFW-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
 ### Endpoint & Logs
 ![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=flat-square&logoColor=white)
@@ -349,6 +351,8 @@ Detection rules are how L1 analysts scale their attention. Good rules catch atta
 ![Linux Logs](https://img.shields.io/badge/Linux_Logs-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-003366?style=flat-square&logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![AppLocker](https://img.shields.io/badge/AppLocker-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Group Policy](https://img.shields.io/badge/Group_Policy-0078D4?style=flat-square&logo=windows&logoColor=white)
 
 ### EDR & Detection Validation
 ![CrowdStrike Falcon](https://img.shields.io/badge/CrowdStrike_Falcon-EF0000?style=flat-square&logo=crowdstrike&logoColor=white)
