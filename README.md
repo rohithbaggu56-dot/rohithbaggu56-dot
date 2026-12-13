@@ -412,7 +412,7 @@ Completed seven SOC analyst simulation internships (Commonwealth Bank and 
 ### 📂 All Repositories
 Hands‑on SOC labs mapped to MITRE ATT&CK and real‑world detection workflows. 
 <details>
-<summary><strong>View all 19 repositories (Click to Expand)</strong></summary>
+<summary><strong>View all 20 repositories (Click to Expand)</strong></summary>
 
 **Real Attack Data:**
 - [Azure-Honeypot-SOC-Lab](https://github.com/rohithbaggu56-dot/Azure-Honeypot-SOC-Lab) – 3,400+ real RDP logins, custom detection rules
@@ -421,6 +421,7 @@ Hands‑on SOC labs mapped to MITRE ATT&CK and real‑world detection workfl
 - [Elastic-SIEM-Lab-Azure-Cloud-Deployment](https://github.com/rohithbaggu56-dot/Elastic-SIEM-Lab-Azure-Cloud-Deployment) – Real SSH attacks, Kibana dashboards
 
 **Enterprise & Detection Labs:**
+- [Windows-Linux-Security-Controls](https://github.com/rohithbaggu56-dot/Windows-Linux-Security-Controls) – Active Directory GPO, AppLocker, Windows Defender Firewall, Linux UFW, and Wazuh monitoring
 - [Enterprise-Active-Directory-SOC-Lab](https://github.com/rohithbaggu56-dot/Enterprise-Active-Directory-SOC-Lab) – Enterprise Active Directory, Wazuh SIEM, Sysmon, PowerShell automation
 - [Sysmon-attack-investigation-lab](https://github.com/rohithbaggu56-dot/Sysmon-attack-investigation-lab) – Full attack chain from payload to credential dumping
 - [SOC-Home-Lab-BlueTeam](https://github.com/rohithbaggu56-dot/SOC-Home-Lab-BlueTeam) – 3-VM home lab with Wazuh, Splunk, pfSense
