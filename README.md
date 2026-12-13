@@ -216,7 +216,34 @@ This methodology runs through every lab. Pick a repo and you'll see exactly this
 
 ---
 
-### Simulated Attack Labs (Under My Control)
+### Hands-on Security Labs (Under My Control)
+
+<details>
+<summary><strong>🛡️ Windows & Linux Security Controls – Configuration and Monitoring</strong></summary>
+
+**What:** Configured and tested Windows and Linux security controls in a VirtualBox home lab to understand application control, firewall behavior, security event logging, and SIEM monitoring.
+
+**Lab Highlights:**
+- Active Directory Group Policy and AppLocker configuration
+- Windows Defender Firewall inbound and outbound rules
+- Windows Filtering Platform event monitoring (5152, 5157)
+- Linux UFW firewall configuration and testing
+- Custom Wazuh detection rule (100003) for blocked Linux firewall traffic
+
+**What I Did:**
+- Configured AppLocker through Active Directory Group Policy.
+- Tested Audit Only and Enforcement modes.
+- Reviewed AppLocker events in Windows Event Viewer.
+- Configured Windows Firewall rules and tested network connectivity.
+- Applied Linux UFW firewall policies.
+- Reviewed blocked traffic logs and created a custom Wazuh rule.
+- Investigated the resulting alerts in the Wazuh dashboard.
+
+**Tools:** Windows Server | Windows 10 | Active Directory | Group Policy | AppLocker | Windows Defender Firewall | Ubuntu | UFW | Wazuh | Kali Linux | pfSense
+
+**Repo:** [Windows-Linux-Security-Controls](https://github.com/rohithbaggu56-dot/Windows-Linux-Security-Controls)
+
+</details>
 
 <details>
 <summary><strong>🔴 Sysmon Attack Investigation – Meterpreter Payload to Credential Theft</strong></summary>
